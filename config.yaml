@@ -1,0 +1,7 @@
+server:
+  database: "data/database.db"
+  port: 3923
+  sources:
+    - path: /files
+      config:
+        defaultEnabled: true
